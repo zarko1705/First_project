@@ -43,4 +43,7 @@ echo "Running Processes: $(ps aux | head -10)" # Show title and 9 processes
 echo ""
 echo "System Performance: $(top -bn 1| head -15)" # top is same as htop, which is user friendly and interactive.
 echo ""
+echo ""
+echo "This is First Project that i am planing to make in order that i master linux command line"
+echo ""
 
